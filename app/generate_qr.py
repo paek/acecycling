@@ -6,8 +6,8 @@ from PIL import Image, ImageDraw
 import os
 
 # ── Config ──
-URL = "http://acecycling.acegame.com/app/index.html"
-ICON_PATH = os.path.join(os.path.dirname(__file__), "..", "icons", "ace_cycling_2st.png")
+URL = "https://acecycling.acegame.com/app/index.html"
+ICON_PATH = os.path.join(os.path.dirname(__file__), "..", "icons", "acecycling_icon_512.png")
 OUTPUT_PATH = os.path.join(os.path.dirname(__file__), "qr_code_app_download.png")
 
 # ── Generate QR code ──

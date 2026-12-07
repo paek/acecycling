@@ -6,6 +6,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google-site-verification" content="Qbn63aeH3JzxrR-umxIvbES1CI59jbTchdFN831oST8" />
     <title>ACE Cycling</title>
+    <meta name="description" content="국내 사이클 대회 일정·경기결과·선수 기록을 한곳에서. 엘리트부터 동호회 대회까지.">
+    <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <link rel="alternate" hreflang="ko" href="https://acecycling.acegame.com/">
+    <link rel="alternate" hreflang="en" href="https://acecycling.acegame.com/index.en.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ACE Cycling">
+    <meta property="og:title" content="ACE Cycling - 사이클 대회일정·경기결과·선수 기록">
+    <meta property="og:description" content="국내 사이클 대회 일정·경기결과·선수 기록을 한곳에서. 엘리트부터 동호회 대회까지.">
+    <meta property="og:image" content="https://acecycling.acegame.com/icons/share_og_1024x500.jpg">
+    <meta property="og:image:width" content="1024">
+    <meta property="og:image:height" content="500">
+    <meta property="og:url" content="https://acecycling.acegame.com/">
 
     <style>
         body {
@@ -153,6 +166,44 @@
             color: #888;
         }
 
+        .intro {
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 16px;
+            margin-top: 20px;
+        }
+
+        .feature-card {
+            padding: 20px 22px;
+            background: #f8faff;
+            border: 1px solid #e3e9f5;
+            border-radius: 12px;
+        }
+
+        .feature-card h3 {
+            margin: 0 0 8px;
+            font-size: 18px;
+        }
+
+        .feature-card ul {
+            margin: 0;
+            padding-left: 18px;
+            line-height: 1.7;
+            font-size: 15px;
+        }
+
+        .notice {
+            margin-top: 20px;
+            font-size: 13px;
+            color: #777;
+            line-height: 1.6;
+        }
+
         .footer {
             margin-top: 50px;
             padding-top: 20px;
@@ -172,12 +223,13 @@
             <a href="index.en.html">EN</a>
         </div>
 
-        <img class="logo" src="https://raw.githubusercontent.com/paek/acecycling/main/icons/acecycling_platform.png">
+        <img class="logo" src="icons/acecycling_platform.png" alt="ACE Cycling">
 
         <h1>ACE Cycling</h1>
 
-        <p>
-            ACE Cycling은 대한민국 사이클 대회의 다양한 정보를 쉽고 빠르게 제공하기 위해 개발된 모바일 애플리케이션입니다.
+        <p class="intro">
+            ACE Cycling은 국내 사이클 대회 정보를 한곳에 모아 보여 주는 앱입니다.<br>
+            로드 · 트랙 · MTB · BMX 엘리트 대회부터 그란폰도 · 메디오폰도 같은 동호회 대회까지, 일정과 결과를 휴대폰에서 바로 확인하세요.
         </p>
 
 
@@ -200,12 +252,66 @@
 
         <h2>주요 기능</h2>
 
-        <ul>
-            <li>🚴 사이클 대회 일정</li>
-            <li>🏆 경기 결과 조회</li>
-            <li>👤 선수 정보 조회</li>
-            <li>📢 공지사항 확인</li>
-        </ul>
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <h3>📢 소식</h3>
+                <ul>
+                    <li>대한사이클연맹 공지사항과 사이클 뉴스를 한 화면에서</li>
+                    <li>종목을 고르면 필요한 소식만 모아서 보기</li>
+                    <li>첨부된 PDF 대회요강과 한글(HWP·HWPX) 문서를 앱 안에서 바로 열기</li>
+                </ul>
+            </div>
+
+            <div class="feature-card">
+                <h3>🚴 대회일정</h3>
+                <ul>
+                    <li>엘리트 · 동호회 대회를 종목별 · 목록 · 캘린더로</li>
+                    <li>일차별 경기일정, 출전명단, 경기결과까지</li>
+                    <li>동호회 대회 접수 상태와 D-day를 한눈에</li>
+                    <li>경기일정을 카카오톡 · 문자로 공유하면 링크를 눌러 앱에서 바로 열기</li>
+                </ul>
+            </div>
+
+            <div class="feature-card">
+                <h3>👤 선수조회</h3>
+                <ul>
+                    <li>엘리트 대회 경기실적을 연령부 · 성별 · 종목별로 조회</li>
+                    <li>MCT 랭킹으로 선수 찾기</li>
+                </ul>
+            </div>
+
+            <div class="feature-card">
+                <h3>📷 멀티미디어</h3>
+                <ul>
+                    <li>엘리트 · 동호회 대회 현장 사진을 종목 · 연도별로</li>
+                    <li>동호회 대회 사진은 대회별 · 사진 작가별로 올라온 곳으로 바로 이동</li>
+                </ul>
+            </div>
+
+            <div class="feature-card">
+                <h3>🧰 도구</h3>
+                <ul>
+                    <li>랜덤 번호 뽑기</li>
+                    <li>80% Rule 랩타임 계산기</li>
+                    <li>안장 각도기: 휴대폰을 안장 위에 눕히거나 옆에 세워 UCI 규정 범위 안인지 확인</li>
+                </ul>
+            </div>
+
+            <div class="feature-card">
+                <h3>📱 넓은 화면 · 그 밖에</h3>
+                <ul>
+                    <li>태블릿과 펼친 폴더블 폰에서 목록과 내용을 양쪽에 나눠 보기</li>
+                    <li>한국어 · 영어 지원</li>
+                    <li>여러 가지 화면 테마</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <p class="notice">
+            ※ 대회 정보, 경기결과, 공지 본문은 대한사이클연맹 등 각 기관이 공개한 자료를 원문 그대로 보여 줍니다. 정확한 내용은 각 기관의 공식 발표를 확인해 주세요.
+        </p>
 
         <h2>문의</h2>
 

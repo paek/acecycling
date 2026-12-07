@@ -6,6 +6,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google-site-verification" content="Qbn63aeH3JzxrR-umxIvbES1CI59jbTchdFN831oST8" />
     <title>ACE Cycling</title>
+    <meta name="description" content="Korean cycling race calendar, results and rider records in one app, from elite to amateur.">
+    <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <link rel="alternate" hreflang="ko" href="https://acecycling.acegame.com/">
+    <link rel="alternate" hreflang="en" href="https://acecycling.acegame.com/index.en.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ACE Cycling">
+    <meta property="og:title" content="ACE Cycling - Korean cycling race calendar, results and rider records">
+    <meta property="og:description" content="Korean cycling race calendar, results and rider records in one app, from elite to amateur.">
+    <meta property="og:image" content="https://acecycling.acegame.com/icons/share_og_1024x500.jpg">
+    <meta property="og:image:width" content="1024">
+    <meta property="og:image:height" content="500">
+    <meta property="og:url" content="https://acecycling.acegame.com/index.en.html">
 
     <style>
         body {
@@ -113,6 +126,44 @@
             color: #888;
         }
 
+        .intro {
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 16px;
+            margin-top: 20px;
+        }
+
+        .feature-card {
+            padding: 20px 22px;
+            background: #f8faff;
+            border: 1px solid #e3e9f5;
+            border-radius: 12px;
+        }
+
+        .feature-card h3 {
+            margin: 0 0 8px;
+            font-size: 18px;
+        }
+
+        .feature-card ul {
+            margin: 0;
+            padding-left: 18px;
+            line-height: 1.7;
+            font-size: 15px;
+        }
+
+        .notice {
+            margin-top: 20px;
+            font-size: 13px;
+            color: #777;
+            line-height: 1.6;
+        }
+
         .footer {
             margin-top: 50px;
             padding-top: 20px;
@@ -132,12 +183,13 @@
             <a href="index.html">KR</a>
         </div>
 
-        <img class="logo" src="https://raw.githubusercontent.com/paek/acecycling/main/icons/acecycling_platform.png" alt="ACE Cycling Platform">
+        <img class="logo" src="icons/acecycling_platform.png" alt="ACE Cycling">
 
         <h1>ACE Cycling</h1>
 
-        <p>
-            ACE Cycling is a mobile application developed to provide quick and easy access to various information about cycling competitions in South Korea.
+        <p class="intro">
+            ACE Cycling brings Korean cycling race information together in one app.<br>
+            From elite road, track, MTB and BMX races to amateur gran fondo and medio fondo events, check schedules and results right on your phone.
         </p>
 
 
@@ -160,12 +212,66 @@
 
         <h2>Key Features</h2>
 
-        <ul>
-            <li>🚴 Cycling Competition Schedule</li>
-            <li>🏆 Race Results Lookup</li>
-            <li>👤 Athlete Information</li>
-            <li>📢 Announcements & Notices</li>
-        </ul>
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <h3>📢 News</h3>
+                <ul>
+                    <li>Korea Cycling Federation notices and cycling news on one screen</li>
+                    <li>Pick a discipline to see only the news that matters to you</li>
+                    <li>Open attached PDF race guides and Hangul (HWP/HWPX) documents right in the app</li>
+                </ul>
+            </div>
+
+            <div class="feature-card">
+                <h3>🚴 Race calendar</h3>
+                <ul>
+                    <li>Elite and amateur races by discipline, as a list or on a calendar</li>
+                    <li>Daily schedules, start lists and results for each race</li>
+                    <li>Registration status and D-day for amateur events at a glance</li>
+                    <li>Share a schedule via KakaoTalk or text, and the link opens straight in the app</li>
+                </ul>
+            </div>
+
+            <div class="feature-card">
+                <h3>👤 Rider search</h3>
+                <ul>
+                    <li>Look up elite race results by age group, gender and event</li>
+                    <li>Find riders through the MCT rankings</li>
+                </ul>
+            </div>
+
+            <div class="feature-card">
+                <h3>📷 Media</h3>
+                <ul>
+                    <li>Race photos from elite and amateur events, by discipline and year</li>
+                    <li>For amateur events, jump straight to where each photographer posted their photos</li>
+                </ul>
+            </div>
+
+            <div class="feature-card">
+                <h3>🧰 Tools</h3>
+                <ul>
+                    <li>Random number draw</li>
+                    <li>80% Rule lap time calculator</li>
+                    <li>Saddle angle meter: lay your phone on the saddle or stand it beside it to check the angle against UCI rules</li>
+                </ul>
+            </div>
+
+            <div class="feature-card">
+                <h3>📱 Large screens & more</h3>
+                <ul>
+                    <li>On tablets and unfolded foldables, see the list and details side by side</li>
+                    <li>Korean and English</li>
+                    <li>Several color themes</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <p class="notice">
+            ※ Race information, results and notices are shown exactly as published by the Korea Cycling Federation and other organizations. Please check each organization's official announcements for authoritative details.
+        </p>
 
         <h2>Contact Us</h2>
 
